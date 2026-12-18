@@ -1,0 +1,144 @@
+/* सामान्य सेटिंग्ज */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdfbf7;
+    color: #2d3436;
+    line-height: 1.6;
+}
+
+/* नेव्हिगेशन बार */
+nav {
+    background-color: #1e272e;
+    padding: 15px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: #ff6b00;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: #ff6b00;
+    color: #ffffff;
+}
+
+/* कला आणि वारसा बॅनर */
+.culture-header {
+    background: linear-gradient(135deg, #2c0b38 0%, #5b1865 100%);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 5px solid #ff9f1a;
+}
+
+.culture-header h1 {
+    font-size: 2.7rem;
+    color: #ff9f1a;
+    margin-bottom: 10px;
+}
+
+.culture-header p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #f1f2f6;
+}
+
+/* मुख्य सेक्शन */
+section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.1rem;
+    color: #2c0b38;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #636e72;
+    margin-bottom: 40px;
+}
+
+/* कला कार्ड्स ग्रिड */
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 28px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.culture-card {
+    background: white;
+    border-radius: 15px;
+    padding: 28px;
+    box-shadow: 0 6px 18px rgba(44, 11, 56, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid #5b1865;
+}
+
+.culture-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(44, 11, 56, 0.16);
+    border-left-color: #ff6b00;
+}
+
+.badge {
+    display: inline-block;
+    background: #f3e5f5;
+    color: #5b1865;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.culture-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+    color: #1e272e;
+}
+
+/* फुटर */
+footer {
+    background-color: #1e272e;
+    color: #d2dae2;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 4px solid #ff6b00;
+}
+
+footer span {
+    color: #ff6b00;
+    font-weight: bold;
+}

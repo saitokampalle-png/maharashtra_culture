@@ -1,0 +1,336 @@
+/* सामान्य सेटिंग्ज */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body 
+{
+    background-color: #f8f9fa;
+    line-height: 1.6; margin: 0;
+             
+        }
+
+/* नेव्हिगेशन बार */
+nav {
+    background-color: #1e272e;
+    padding: 15px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: #ff6b00;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: #ff6b00;
+    color: #ffffff;
+}
+
+/* मुख्य बॅनर (Hero Section) */
+.hero {
+    background: linear-gradient(rgba(30, 39, 46, 0.85), rgba(30, 39, 46, 0.85)), 
+                url('https://unsplash.com') center/cover;
+    height: 68vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    border-bottom: 5px solid #ff6b00;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: #ff6b00;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #d2dae2;
+}
+
+/* जिल्हा सर्च बार */
+.search-box {
+    display: flex;
+    background: white;
+    padding: 6px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    width: 100%;
+    border-radius: 30px;
+}
+
+.search-box a {
+    background-color: #ff6b00;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.search-box a:hover {
+    background-color: #e65100;
+}
+
+/* सेक्शन रचना */
+section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.1rem;
+    color: #1e272e;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #636e72;
+    margin-bottom: 40px;
+}
+
+/* CSS Radio Button Tabs (खाद्यसंस्कृती) */
+.tabs-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tabs-container input[type="radio"] {
+    display: none;
+}
+
+.tab-labels {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.tab-labels label {
+    padding: 12px 26px;
+    background-color: #e2e8f0;
+    color: #1e272e;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.tab-labels label:hover {
+    border-color: #ff6b00;
+}
+
+#tab-kokan:checked ~ .tab-labels label[for="tab-kokan"],
+#tab-paschim:checked ~ .tab-labels label[for="tab-paschim"],
+#tab-vidarbha:checked ~ .tab-labels label[for="tab-vidarbha"],
+#tab-marathwada:checked ~ .tab-labels label[for="tab-marathwada"] {
+    background-color: #ff6b00;
+    color: white;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.4);
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#tab-kokan:checked ~ .content-kokan,
+#tab-paschim:checked ~ .content-paschim,
+#tab-vidarbha:checked ~ .content-vidarbha,
+#tab-marathwada:checked ~ .content-marathwada {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* फूड कार्ड्स */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 4px solid #ff6b00;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.badge {
+    display: inline-block;
+    background: #fff3e0;
+    color: #e65100;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+    color: #1e272e;
+}
+
+/* नकाशा विभाग */
+.map-container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+iframe {
+    width: 100%;
+    height: 430px;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* फुटर */
+footer {
+    background-color: #1e272e;
+    color: #d2dae2;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 4px solid #ff6b00;
+}
+
+footer span {
+    color: #ff6b00;
+    font-weight: bold;
+}
+/* रेडिओ बटन्स लपवण्यासाठी */
+.dist-radio {
+  display: none;
+}
+
+/* बटन्सची रांग */
+.district-select-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.district-select-bar label {
+  padding: 8px 16px;
+  border: 2px solid #e67e22;
+  color: #e67e22;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* निवडलेल्या बटणचा रंग बदलण्यासाठी */
+#dist-mumbai:checked ~ .district-select-bar label[for="dist-mumbai"],
+#dist-pune:checked ~ .district-select-bar label[for="dist-pune"],
+#dist-kolhapur:checked ~ .district-select-bar label[for="dist-kolhapur"],
+#dist-nagpur:checked ~ .district-select-bar label[for="dist-nagpur"] {
+  background-color: #e67e22;
+  color: white;
+}
+
+/* मॅप कंटेनर (यामुळे पिन नकाशाच्या आतच राहतील) */
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 700px; /* तुमच्या पेजनुसार रुंदी बदला */
+  margin: 0 auto;
+}
+
+.base-map {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* सामान्य अवस्थेत जिल्ह्याचे नाव */
+.map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #333;
+  border: 1px solid #888;
+  transition: 0.3s;
+}
+
+/* बाण (सुरुवातीला लपलेला) */
+.pin-arrow {
+  display: none;
+  font-size: 20px;
+  color: #d63031;
+  text-align: center;
+  animation: arrowBounce 0.7s infinite alternate;
+}
+
+@keyframes arrowBounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-6px); }
+}
+ .district-name {
+    font-weight: normal;
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+  }
+
